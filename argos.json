@@ -1,0 +1,21 @@
+{
+  "id": "argos.plantilla",
+  "publisher": "argos",
+  "version": "0.1.0",
+  "api": "^2.0.0",
+  "core": ">=0.2.0 <1.0.0",
+  "title": "Plantilla",
+  "description": "Describe en una frase lo que hace Plantilla.",
+  "icon": "recursos/icono.svg",
+  "ui": { "element": "argos-plantilla", "entry": "ui/main.js" },
+  "backend": { "kind": "sidecar", "entry": "backend/argos-plantilla" },
+  "contributes": {
+    "sidebar": [{ "id": "plantilla", "label": "Plantilla" }],
+    "commands": [{ "id": "argos.plantilla.saludar", "label": "Plantilla: Saludar" }],
+    "settings": [
+      { "id": "nombre", "label": "Nombre para el saludo", "type": "string", "default": "mundo" }
+    ]
+  },
+  "activation": ["onOpen", "onCommand"],
+  "permissions": ["workspace.read"]
+}
